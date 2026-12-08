@@ -51,6 +51,7 @@ Einblick in die verschiedenen Diagnosefunktionen des Toolkits.
 ![Intune Diagnose](screenshots/intune.png)
 
 ---
-
+### SCCM Client Diagnose
+![SCCM Diagnose](screenshots/sccm.png)
 *Die Screenshots stammen aus lokalen Funktionstests.
 Personenbezogene Daten wurden anonymisiert.*
