@@ -23,3 +23,34 @@ Die Idee hinter diesem Projekt ist einfach: Wiederkehrende Aufgaben automatisier
 ## Hintergrund
 
 Dieses Toolkit orientiert sich an typischen Aufgaben und Fehlerbildern aus meinem Arbeitsalltag im IT-Support. Mein Ziel war es, häufig benötigte Diagnosefunktionen in einem zentralen Werkzeug zusammenzufassen.
+
+
+## Screenshots
+
+Einblick in die verschiedenen Diagnosefunktionen des Toolkits.
+
+### Hauptmenü
+![Hauptmenü](screenshots/hauptmenue.png)
+
+### System Health Check
+![System Health Check](screenshots/system-health.png)
+
+### Event Log Analyse
+![Event Log Analyse](screenshots/eventlog.png)
+
+### Netzwerkdiagnose
+![Netzwerkdiagnose](screenshots/netzwerk.png)
+
+### Service Monitoring
+![Service Monitoring](screenshots/services.png)
+
+### Active Directory Diagnose
+![Active Directory](screenshots/active-directory.png)
+
+### Microsoft Intune Diagnose
+![Intune Diagnose](screenshots/intune.png)
+
+---
+
+*Die Screenshots stammen aus lokalen Funktionstests.
+Personenbezogene Daten wurden anonymisiert.*
