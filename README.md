@@ -1,29 +1,25 @@
-# IT-Admin-Toolkit
-PowerShell-basiertes Toolkit für IT-Administration und 2nd-Level-Support mit Schwerpunkt auf Systemüberwachung, Fehlerdiagnose, Log-Analyse, Netzwerkdiagnose und Endpoint-Management (Intune, SCCM, Active Directory).
+# IT Admin Toolkit
 
-Ein praxisorientiertes PowerShell-Projekt für IT-Administratoren und den 2nd-Level-Support.
+Eine Sammlung von PowerShell-Skripten für den täglichen Einsatz in der IT-Administration und im 2nd-Level-Support.
 
-## Projektziel
+Die Idee hinter diesem Projekt ist einfach: Wiederkehrende Aufgaben automatisieren, Fehler schneller eingrenzen und relevante Systeminformationen zentral abrufen.
 
-Automatisierung und Vereinfachung der Systemüberwachung, Fehlerdiagnose und Fehlerbehebung in Windows-basierten IT-Umgebungen.
+## Funktionen
 
-## Geplante Funktionen
+- System Health Check – CPU, RAM und Festplatten
+- Event Log Analyse – Windows-Fehler und Warnungen
+- Netzwerkdiagnose – DNS, IP und Erreichbarkeit
+- Service Monitoring – Überprüfung wichtiger Windows-Dienste
+- Active Directory – Benutzer- und Kontodiagnose
+- Intune – Client- und Synchronisationsdiagnose
+- SCCM – Client- und Log-Analyse
 
- Systemüberwachung (CPU, RAM, Festplatte)
- Windows Event Log Analyse
- Netzwerkdiagnose (DNS, DHCP, TCP/IP)
- Überwachung von Windows-Diensten
- Active Directory Diagnose
- Microsoft Intune Troubleshooting
- SCCM / MECM Troubleshooting
- Automatisierte Health Checks
- Praxisnahe Ticket- und Fehlerszenarien
- Root Cause Analysis
+## Voraussetzungen
 
-## Technologien
+- Windows 10 / 11
+- PowerShell 5.1 oder höher
+- Administratorrechte für bestimmte Abfragen
 
-PowerShell | Windows Server | Active Directory | Intune | SCCM | Microsoft Entra ID
+## Hintergrund
 
-## Projektstatus
-
-In Entwicklung 🚧
+Dieses Toolkit orientiert sich an typischen Aufgaben und Fehlerbildern aus meinem Arbeitsalltag im IT-Support. Mein Ziel war es, häufig benötigte Diagnosefunktionen in einem zentralen Werkzeug zusammenzufassen.
