@@ -9,16 +9,16 @@ Automatisierung und Vereinfachung der Systemüberwachung, Fehlerdiagnose und Feh
 
 ## Geplante Funktionen
 
-- Systemüberwachung (CPU, RAM, Festplatte)
-- Windows Event Log Analyse
-- Netzwerkdiagnose (DNS, DHCP, TCP/IP)
-- Überwachung von Windows-Diensten
-- Active Directory Diagnose
-- Microsoft Intune Troubleshooting
-- SCCM / MECM Troubleshooting
-- Automatisierte Health Checks
-- Praxisnahe Ticket- und Fehlerszenarien
-- Root Cause Analysis
+ Systemüberwachung (CPU, RAM, Festplatte)
+ Windows Event Log Analyse
+ Netzwerkdiagnose (DNS, DHCP, TCP/IP)
+ Überwachung von Windows-Diensten
+ Active Directory Diagnose
+ Microsoft Intune Troubleshooting
+ SCCM / MECM Troubleshooting
+ Automatisierte Health Checks
+ Praxisnahe Ticket- und Fehlerszenarien
+ Root Cause Analysis
 
 ## Technologien
 
