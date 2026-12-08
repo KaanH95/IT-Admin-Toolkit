@@ -53,5 +53,35 @@ Einblick in die verschiedenen Diagnosefunktionen des Toolkits.
 ---
 ### SCCM Client Diagnose
 ![SCCM Diagnose](screenshots/sccm.png)
+
+
+## Installation und Start
+
+1. Repository über "Code > Download ZIP" herunterladen.
+2. ZIP-Datei entpacken.
+3. Den Projektordner öffnen.
+4. In der Adressleiste "powershell" eingeben.
+5. Das Toolkit starten:
+
+```powershell
+.\IT-Admin-Toolkit.ps1
+```
+
+## Testumgebung
+
+- Windows 11 Home
+- Windows PowerShell 5.1
+- Lokale Funktionstests erfolgreich
+
+AD, Intune und SCCM wurden bisher ohne aktive
+Unternehmensanbindung getestet.
+
+## Sicherheit
+
+Das Toolkit dient ausschließlich der Diagnose.
+Es nimmt keine Änderungen an der Systemkonfiguration vor.
+Die geltenden Ausführungsrichtlinien sind zu beachten.
+
+
 *Die Screenshots stammen aus lokalen Funktionstests.
 Personenbezogene Daten wurden anonymisiert.*
